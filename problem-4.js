@@ -1,0 +1,10 @@
+// **********problem-4***********
+var fileName = '#pdfData.jpg';
+
+if(fileName.startsWith('#') || fileName.endsWith('.pdf') || fileName.endsWith('.docx')){
+    console.log("Store");
+}
+
+else{
+    console.log("Delete");
+}
